@@ -382,25 +382,32 @@ sequenceDiagram
 ## 13. Діаграма станів AUTO / MANUAL / FAULT
 
 ```mermaid
-stateDiagram-v2
-  direction LR
-  [*] --> BOOT
-  BOOT --> AUTO: налаштування з NVS (або заводські + сповіщення)
-  AUTO --> MANUAL: валідна команда оператора
-  MANUAL --> AUTO: команда / 30 хв без дій / перезавантаження
-  AUTO --> FAULT: 3 невдалі зчитування датчика
-  MANUAL --> FAULT: 3 невдалі зчитування датчика
-  FAULT --> AUTO: 3 валідні зчитування
-  note right of FAULT
-    Окремо для поливу і вентиляції.
-    Полив: насос OFF.
-    Вентиляція: налаштований безпечний стан.
-    Ручні команди відхиляються.
-  end note
-  note right of MANUAL
-    Захисні ліміти Safety Supervisor
-    діють і в ручному режимі.
-  end note
+flowchart TB
+  start(("●")) --> BOOT
+  BOOT(["<b>BOOT</b><br/>виходи OFF"])
+  AUTO(["<b>AUTO</b><br/>автоматика за порогами"])
+  MANUAL(["<b>MANUAL</b><br/>ручні команди"])
+  FAULT(["<b>FAULT</b><br/>безпечний стан механізму"])
+  BOOT -->|"налаштування з NVS<br/>(або заводські + сповіщення)"| AUTO
+  AUTO -->|"валідна команда оператора"| MANUAL
+  MANUAL -->|"команда · 30 хв без дій ·<br/>перезавантаження"| AUTO
+  AUTO -->|"3 невдалі зчитування датчика"| FAULT
+  MANUAL -->|"3 невдалі зчитування датчика"| FAULT
+  FAULT -->|"3 валідні зчитування"| AUTO
+  n1["Захисні ліміти Safety Supervisor<br/>діють і в ручному режимі"]
+  n2["Окремо для поливу й вентиляції.<br/>Полив: насос OFF.<br/>Вентиляція: налаштований безпечний стан.<br/>Ручні команди відхиляються."]
+  MANUAL -.- n1
+  FAULT -.- n2
+  classDef st fill:#FFFFFF,stroke:#247A52,stroke-width:2px,color:#17231C
+  classDef auto fill:#102820,stroke:#102820,color:#FFFFFF
+  classDef fault fill:#FFF6D6,stroke:#C9A227,stroke-width:2px,color:#5C4A07
+  classDef note fill:#F5F7F4,stroke:#B9D3C3,color:#55685D
+  classDef dot fill:#102820,stroke:#102820,color:#102820
+  class BOOT,MANUAL st
+  class AUTO auto
+  class FAULT fault
+  class n1,n2 note
+  class start dot
 ```
 
 | Перехід | Умова | Дія |
