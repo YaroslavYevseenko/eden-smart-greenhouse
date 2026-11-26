@@ -10,7 +10,7 @@
 
 | Матеріал | Адреса |
 |---|---|
-| Development Roadmap (GitHub Project) | див. вкладку **Projects** цього репозиторію |
+| Development Roadmap (GitHub Project) | https://github.com/users/YaroslavYevseenko/projects/1 — Board за статусами · Backlog за спринтами · Roadmap за датами |
 | Задачі | [Issues](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues) — 32 задачі, 444 год, 4 спринти |
 | Architecture Description | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · [вебверсія](https://frolicking-pastelito-d78465.netlify.app/architecture.html) |
 | Commercial Proposal CP-2027-001 | [docs/COMMERCIAL_PROPOSAL.md](docs/COMMERCIAL_PROPOSAL.md) · [вебверсія](https://frolicking-pastelito-d78465.netlify.app/proposal.html) |
