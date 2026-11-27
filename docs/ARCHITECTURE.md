@@ -608,13 +608,13 @@ erDiagram
 |---|---|---|
 | NFR-01 Період опитування датчиків | [T07 (#7)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/7) | [T26 (#26)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/26) |
 | NFR-02 Час локальної реакції | [T11 (#11)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/11) | [T26 (#26)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/26) |
-| NFR-03 Оновлення вебпанелі | — | [T26 (#26)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/26) |
+| NFR-03 Оновлення вебпанелі | [T13 (#13)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/13), [T18 (#18)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/18), [T22 (#22)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/22) | [T26 (#26)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/26) |
 | NFR-04 Надійність | [T05 (#5)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/5), [T13 (#13)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/13), [T27 (#27)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/27), [T28 (#28)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/28) | [T26 (#26)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/26) |
 | NFR-05 Безпека | [T17 (#17)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/17), [T21 (#21)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/21), [T23 (#23)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/23), [T30 (#30)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/30) | [T26 (#26)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/26) |
 | NFR-06 Відновлення після перезавантаження | [T19 (#19)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/19), [T30 (#30)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/30) | [T26 (#26)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/26) |
 | NFR-07 Несправність датчика | [T07 (#7)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/7), [T12 (#12)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/12) | [T26 (#26)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/26) |
 | NFR-08 Захист обладнання | [T09 (#9)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/9), [T12 (#12)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/12) | [T26 (#26)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/26) |
-| NFR-09 Масштабованість | — | [T26 (#26)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/26) |
+| NFR-09 Масштабованість | [T03 (#3)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/3), [T18 (#18)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/18) (до 4 контролерів — перевірка T26) | [T26 (#26)](https://github.com/YaroslavYevseenko/eden-smart-greenhouse/issues/26) |
 
 ## 21. Архітектурні рішення (ADR)
 
